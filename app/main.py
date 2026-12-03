@@ -6,6 +6,7 @@ from app.pricing import calculate_price
 
 app = Flask(__name__)
 
+
 @app.route("/price")
 def price():
     size = request.args.get("size", "")
